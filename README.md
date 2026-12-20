@@ -19,7 +19,7 @@ This project is designed to demonstrate SQL skills and techniques typically used
 
 ### 1. Database Setup
 
-- **Database Creation**: The project starts by creating a database named `SQL_Project2`.
+- **Database Creation**: The project starts by creating a database named `Retail Sales Analysis Dataset`.
 - **Table Creation**: A table named `retail_sales` is created to store the sales data. The table structure includes columns for transaction ID, sale date, sale time, customer ID, gender, age, product category, quantity sold, price per unit, cost of goods sold (COGS), and total sale amount.
 
 ```sql
@@ -51,13 +51,15 @@ Customer Count: Find out how many unique customers are in the dataset.
 
 Null Value Check: Check for any null values in the dataset and delete records with missing data.
 
-SQL
+```sql
 SELECT * FROM retail_sales
 LIMIT 10;
-
+```
+```sql
 SELECT 
     COUNT(*) 
 FROM retail_sales;
+```
 
 ---- 2. Data Cleaning ----
 
@@ -104,7 +106,9 @@ WHERE
 ---- Data Exploration ----
 
 -- How many sales we have?
+```sql
 SELECT COUNT(*) as total_sale FROM retail_sales;
+```
 
 -- How many unique customers we have?
 SELECT COUNT(DISTINCT customer_id) as total_sale FROM retail_sales;
