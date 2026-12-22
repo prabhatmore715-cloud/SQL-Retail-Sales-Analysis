@@ -111,7 +111,9 @@ SELECT COUNT(*) as total_sale FROM retail_sales;
 ```
 
 -- How many unique customers we have?
+```sql
 SELECT COUNT(DISTINCT customer_id) as total_sale FROM retail_sales;
+```
 
 ---- 3. Data Analysis & Findings ----
 The following SQL queries were developed to answer specific business questions:
